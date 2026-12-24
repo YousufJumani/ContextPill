@@ -151,7 +151,7 @@ See [ROADMAP.md](ROADMAP.md) for planned features, milestones, and contributor-f
 
 ## Contributing
 
-Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+Developers are welcome to contribute! If you have a better idea, suggestions for more features, proposals for a different tech stack, or improvements of any kind, feel free to open an issue or submit a pull request. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before getting started.
 
 ## License
 
